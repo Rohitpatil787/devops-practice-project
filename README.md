@@ -25,6 +25,10 @@ python -m unittest discover -s tests -v
 
 The checks start the API on a temporary local port and verify the health response and the not-found response.
 
+## Continuous integration
+
+GitHub Actions runs the automated checks on every push and pull request. Open the **Actions** tab in the GitHub repository to see each run.
+
 ## Build and run with Docker
 
 ```powershell
