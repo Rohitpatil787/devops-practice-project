@@ -25,6 +25,21 @@ python -m unittest discover -s tests -v
 
 The checks start the API on a temporary local port and verify the health response and the not-found response.
 
+## Build and run with Docker
+
+```powershell
+docker build -t devops-practice-api .
+docker run --rm -p 8000:8000 devops-practice-api
+```
+
+In another terminal, check the containerized API:
+
+```powershell
+Invoke-RestMethod http://localhost:8000/health
+```
+
+Stop the container with `Ctrl+C`.
+
 ## Project roadmap
 
 1. Create the API and repository
