@@ -27,7 +27,7 @@ The checks start the API on a temporary local port and verify the health respons
 
 ## Continuous integration
 
-GitHub Actions runs the automated checks on every push and pull request. Open the **Actions** tab in the GitHub repository to see each run.
+GitHub Actions runs the automated checks on every push and pull request. After checks pass on the default branch, it builds the Docker image and publishes it to GitHub Container Registry (GHCR). Open the **Actions** tab in the GitHub repository to see each run. The image is tagged `latest` and with the commit SHA.
 
 ## Build and run with Docker
 
