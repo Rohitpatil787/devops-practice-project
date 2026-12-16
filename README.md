@@ -1,0 +1,28 @@
+# DevOps Practice API
+
+A tiny Python API used to practice the software delivery path: Git, Docker, CI/CD, Terraform, AWS ECS, and monitoring.
+
+## Run locally
+
+Requires Python 3.10 or later. No third-party packages are needed.
+
+```powershell
+python app.py
+```
+
+Open these endpoints in a browser:
+
+- http://localhost:8000/ — returns a greeting
+- http://localhost:8000/health — returns the service health status
+
+Stop the server with `Ctrl+C`.
+
+## Project roadmap
+
+1. Create the API and repository
+2. Add automated checks
+3. Containerize with Docker
+4. Build a CI workflow
+5. Provision AWS infrastructure with Terraform
+6. Deploy to ECS Fargate
+7. Add CloudWatch logs and practice troubleshooting
