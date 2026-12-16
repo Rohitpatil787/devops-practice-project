@@ -17,6 +17,14 @@ Open these endpoints in a browser:
 
 Stop the server with `Ctrl+C`.
 
+## Run automated checks
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+The checks start the API on a temporary local port and verify the health response and the not-found response.
+
 ## Project roadmap
 
 1. Create the API and repository
